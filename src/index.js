@@ -52,6 +52,8 @@ export default {
       const res = new Response(upstream.body, upstream);
       const loc = res.headers.get("location");
       if (loc) res.headers.set("location", publicLocation(loc, url.hostname));
+      // Keep the WordPress section out of search results, whatever WordPress says.
+      res.headers.set("X-Robots-Tag", "noindex, nofollow");
       return res;
     } catch (err) {
       // Never take the static site down because this script or the origin failed.
