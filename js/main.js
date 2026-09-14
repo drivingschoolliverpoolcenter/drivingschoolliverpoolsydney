@@ -42,8 +42,8 @@ faqButtons.forEach((button) => {
   });
 });
 
-// Web3Forms enquiry form: submit in place so the visitor stays on the page.
-// Without JS the plain POST still works and Web3Forms shows its own confirmation.
+// Web3Forms enquiry form: submit in the background, then send the visitor to
+// /thank-you/. Without JS the plain POST still lands there via the redirect field.
 document.querySelectorAll(".enquiry-form").forEach((form) => {
   const status = form.querySelector(".form-status");
   const button = form.querySelector('button[type="submit"]');
@@ -66,8 +66,8 @@ document.querySelectorAll(".enquiry-form").forEach((form) => {
 
       if (data.success) {
         form.reset();
-        status.textContent =
-          "Thanks, your enquiry has been sent. We will reply during branch hours.";
+        window.location.href = "/thank-you/";
+        return;
       } else {
         status.classList.add("is-error");
         status.textContent = failure;
