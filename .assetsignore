@@ -82,3 +82,11 @@ img/opt/learner-driver-lessons-liverpool-parking-lot-success.webp
 img/learner-driver-lessons-liverpool-parking-lot-success.jpg
 img/opt/logbook-hours-3-for-1-liverpool-learner-driver.webp
 img/logbook-hours-3-for-1-liverpool-learner-driver.jpg
+
+# Local tool output and downloaded archives - never publish
+.wrangler/
+mapbox-agent-skills-main.zip
+
+# Former instructor photos (owner decision 2026-12-11) - not used, never publish
+img/ashraf-senior-driving-instructor-liverpool1.jpg
+img/opt/ashraf-senior-driving-instructor-liverpool1.webp
