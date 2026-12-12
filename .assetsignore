@@ -90,3 +90,11 @@ mapbox-agent-skills-main.zip
 # Former instructor photos (owner decision 2026-12-11) - not used, never publish
 img/ashraf-senior-driving-instructor-liverpool1.jpg
 img/opt/ashraf-senior-driving-instructor-liverpool1.webp
+
+# Internal files found public on 2026-12-12 (report item A7, exposed leftovers)
+.claude/
+.tmp_docx_extract/
+tools/
+wrangler.jsonc
+CLAUDE.md
+seo-geo-claude-skills-main/

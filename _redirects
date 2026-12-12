@@ -13,11 +13,6 @@
 # -----------------------------------------------------------------------------
 /index.html / 301
 
-# Camden page moved to the primary site (2026-11-09)
-/camden-driving-school https://www.sydneysouth.net/camden-driving-school/ 301
-/camden-driving-school/ https://www.sydneysouth.net/camden-driving-school/ 301
-/camden-driving-school/index.html https://www.sydneysouth.net/camden-driving-school/ 301
-
 # -----------------------------------------------------------------------------
 # 2. No-trailing-slash → trailing-slash (permanent 301)
 #    Cloudflare Pages auto-adds trailing slashes with a 307 Temporary Redirect.

@@ -7,7 +7,10 @@
 // To disconnect WordPress, set WP_ORIGIN back to null. The Worker then answers
 // /campbelltown/ with the built-in placeholder and nothing else changes.
 
-const WP_ORIGIN = "wp-origin.drivingschoolliverpool.sydney";
+// Disconnected 2026-12-12 (report item A7 Edit 3, owner approved): /campbelltown/
+// now returns the static site's 404. To reconnect, set it back to
+// "wp-origin.drivingschoolliverpool.sydney".
+const WP_ORIGIN = null;
 const WP_PREFIX = "/campbelltown";
 
 export default {
@@ -20,7 +23,7 @@ export default {
       // Everything that is not /campbelltown/* is the static site. Untouched.
       if (!mine) return env.ASSETS.fetch(request);
 
-      if (!WP_ORIGIN) return stageOnePage(url);
+      if (!WP_ORIGIN) return env.ASSETS.fetch(request);
 
       // WordPress is installed at the root of the origin, not in a folder named
       // campbelltown, so the prefix comes off on the way out and goes back on
